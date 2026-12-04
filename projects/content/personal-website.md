@@ -1,7 +1,7 @@
 ---
 title: "Personal Website: My Digital Garden & Portfolio"
 date: "2026-09-03"
-description: "A personal portfolio and digital garden showcasing my software engineering projects, technical notes and controversial psychology through opposing lenses."
+description: "A personal portfolio and digital garden showcasing my software engineering projects, technical notes."
 techStack: ["React", "TypeScript", "TailwindCSS", "Vite", "MPA"]
 repoUrl: "https://github.com/haicuong/personal-website"
 liveUrl: "https://haicuong.me"
@@ -77,7 +77,6 @@ description: "A short summary"
 tags: ["Technical Note", "React"]
 coverImage: "/images/blog/my-post/cover.webp"
 ---
-
 Your post content here...
 ```
 
@@ -95,7 +94,6 @@ repoUrl: "https://github.com/user/repo"
 liveUrl: "https://project.example.com"
 coverImage: "/images/projects/my-project/cover.webp"
 ---
-
 Your project description here...
 ```
 
@@ -148,6 +146,7 @@ For the rendering and hydration flow, build pipeline details, and conventions, s
 ## 🚀 Deployment
 
 Built output is in `dist/`. Deploy to:
+
 - Vercel
 - GitHub Pages
 - Netlify
